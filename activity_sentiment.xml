@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F6F4F8"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+<TextView android:id="@+id/nlp_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Text and speech check-in" android:textSize="26sp" android:textColor="#29233D" android:padding="8dp"/>
+<TextView android:id="@+id/nlp_note" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Type your feelings or use Android speech recognition. Your speech provider may process audio online. Review transcription before analyzing; text is not saved." android:textSize="16sp" android:textColor="#29233D" android:padding="8dp"/>
+<EditText android:id="@+id/sentiment_input" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="How are you feeling?" android:inputType="textMultiLine"/>
+<Button android:id="@+id/speak" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Speak answer" android:textAllCaps="false"/>
+<Button android:id="@+id/analyze_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Analyze text" android:textAllCaps="false"/>
+<TextView android:id="@+id/sentiment_result" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="16sp" android:textColor="#29233D" android:padding="8dp"/>
+<Button android:id="@+id/accept_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Use estimate" android:textAllCaps="false"/>
+</LinearLayout></ScrollView>

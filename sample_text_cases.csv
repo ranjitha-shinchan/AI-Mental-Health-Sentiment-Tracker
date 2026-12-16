@@ -1,0 +1,7 @@
+text,expected
+I am happy today,Happy
+I feel sad,Sad
+I am excited,Excited
+I feel neutral,Neutral
+I am not happy,Uncertain
+Happy but sad,Uncertain
