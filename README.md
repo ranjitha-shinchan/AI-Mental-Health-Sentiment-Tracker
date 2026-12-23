@@ -1,4 +1,4 @@
-# Student 3 — NLP and speech-to-text
+# NLP and speech-to-text
 Owns Android speech intent, editable transcript UI, English rule-based sentiment classification and unit test. No trained NLP model was supplied. The implementation uses explicit lexical categories, simple negation handling and uncertainty on conflicting cues rather than pretending to use a trained model. It does not detect sarcasm, Hindi/Marathi, clinical distress or mental-health diagnoses. No text is uploaded or saved by this module. Android speech provider can process audio online; user consent precedes launch.
 
 ## Integration / dependencies
