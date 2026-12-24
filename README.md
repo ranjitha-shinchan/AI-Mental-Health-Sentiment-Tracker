@@ -1,4 +1,4 @@
-# Student 1 — Android frontend and Firebase
+# Android frontend and Firebase
 Owns the host Android project, Java/XML login/dashboard, Firebase Authentication, RTDB security and repository, mood fusion, history and reports. The other three folders own their individual feature sources; this host references them without copying.
 
 ## Setup (all four folders required)
