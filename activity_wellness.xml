@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F6F4F8"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+<TextView android:id="@+id/well_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Wellness space" android:textSize="26sp" android:textColor="#29233D" android:padding="8dp"/>
+<TextView android:id="@+id/well_guidance" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="16sp" android:textColor="#29233D" android:padding="8dp"/>
+<Button android:id="@+id/ai_guidance" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Request AI guidance (optional)" android:textAllCaps="false"/>
+<Button android:id="@+id/ground" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="5–4–3–2–1 grounding" android:textAllCaps="false"/>
+<TextView android:id="@+id/ground_prompt" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="16sp" android:textColor="#29233D" android:padding="8dp"/>
+<Button android:id="@+id/ground_next" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Next grounding step" android:textAllCaps="false"/>
+<Button android:id="@+id/breath" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Start breathing" android:textAllCaps="false"/>
+<TextView android:id="@+id/breath_status" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="16sp" android:textColor="#29233D" android:padding="8dp"/>
+<Button android:id="@+id/stop_breath" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Stop breathing" android:textAllCaps="false"/>
+<Button android:id="@+id/new_puzzle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="New focus puzzle" android:textAllCaps="false"/>
+<TextView android:id="@+id/puzzle_question" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="16sp" android:textColor="#29233D" android:padding="8dp"/>
+<EditText android:id="@+id/puzzle_answer" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Answer" android:inputType="number"/>
+<Button android:id="@+id/puzzle_submit" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Check answer" android:textAllCaps="false"/>
+<TextView android:id="@+id/puzzle_status" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="16sp" android:textColor="#29233D" android:padding="8dp"/>
+<TextView android:id="@+id/diary_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Reflective diary" android:textSize="21sp" android:textColor="#29233D" android:padding="8dp"/>
+<EditText android:id="@+id/diary_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Write a private reflection" android:inputType="textMultiLine"/>
+<Button android:id="@+id/diary_save" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Save diary" android:textAllCaps="false"/>
+<Button android:id="@+id/diary_read" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Show saved diary" android:textAllCaps="false"/>
+<TextView android:id="@+id/diary_status" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="16sp" android:textColor="#29233D" android:padding="8dp"/>
+<Button android:id="@+id/diary_delete" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Delete latest displayed diary" android:textAllCaps="false"/>
+<TextView android:id="@+id/video_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Mood-based videos" android:textSize="21sp" android:textColor="#29233D" android:padding="8dp"/>
+<Button android:id="@+id/load_video" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Load YouTube recommendations" android:textAllCaps="false"/>
+<Button android:id="@+id/browser_video" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Open YouTube in browser" android:textAllCaps="false"/>
+<EditText android:id="@+id/video_id" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Optional: YouTube video ID" android:inputType="text"/>
+<Button android:id="@+id/play_video" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Load selected video in WebView"/>
+<WebView android:id="@+id/video_web" android:layout_width="match_parent" android:layout_height="380dp"/></LinearLayout></ScrollView>
