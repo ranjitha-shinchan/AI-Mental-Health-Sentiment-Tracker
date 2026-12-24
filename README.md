@@ -1,4 +1,4 @@
-# Student 4 — Wellness and recommendations
+Wellness and recommendations
 Owns mood-specific guidance, YouTube WebView, grounding, paced breathing, arithmetic focus mini-game, journaling UI, optional generative AI client/backend and tests. Firebase diary persistence is an integration call to Student 1, not duplicated here.
 
 ## Setup
