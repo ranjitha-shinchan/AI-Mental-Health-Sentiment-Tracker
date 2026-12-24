@@ -1,0 +1,13 @@
+.gradle/
+**/build/
+local.properties
+**/google-services.json
+**/service-account*.json
+.env
+__pycache__/
+.venv/
+*.jks
+*.keystore
+.idea/
+out/
+*.class

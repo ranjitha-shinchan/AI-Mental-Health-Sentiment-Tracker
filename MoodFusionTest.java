@@ -1,0 +1,2 @@
+import com.tour2tech.mentalhealth.MoodFusion;
+public class MoodFusionTest {public static void main(String[] a){String[][] cases={{"Happy","Happy","Happy"},{"Happy","Sad","Uncertain"},{"Uncertain","Excited","Excited"},{"Neutral",null,"Neutral"},{null,null,"Uncertain"}};for(String[] c:cases)if(!c[2].equals(MoodFusion.combine(c[0],c[1])))throw new AssertionError();System.out.println("5 fusion assertions passed");}}

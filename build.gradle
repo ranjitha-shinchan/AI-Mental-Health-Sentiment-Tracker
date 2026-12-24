@@ -1,0 +1,35 @@
+plugins {
+    id 'com.android.application'
+    id 'com.google.gms.google-services'
+}
+android {
+    namespace 'com.tour2tech.mentalhealth'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.tour2tech.mentalhealth'
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+        buildConfigField 'String', 'GUIDANCE_URL', '""'
+    }
+    buildFeatures { buildConfig true }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    sourceSets {
+        main {
+            // Each contribution stays in its own sibling directory.
+            ['Student_2_CNN_TFLite','Student_3_NLP_Speech','Student_4_Wellness_Recommendations'].each { folder ->
+                def module = rootProject.file('../' + folder + '/android/src/main')
+                java.srcDir new File(module, 'java')
+                res.srcDir new File(module, 'res')
+                assets.srcDir new File(module, 'assets')
+            }
+        }
+    }
+}
+dependencies {
+    implementation platform('com.google.firebase:firebase-bom:33.1.2')
+    implementation 'com.google.firebase:firebase-auth'
+    implementation 'com.google.firebase:firebase-database'
+    implementation 'org.tensorflow:tensorflow-lite:2.14.0'
+}

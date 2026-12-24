@@ -1,0 +1,48 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "moodHistory": {
+      "$uid": {
+        ".read": "auth != null && auth.uid == $uid",
+        ".indexOn": [
+          "timestamp"
+        ],
+        "$id": {
+          ".write": "auth != null && auth.uid == $uid",
+          ".validate": "newData.hasChildren(['mood', 'timestamp'])",
+          "mood": {
+            ".validate": "newData.isString() && (newData.val() == 'Happy' || newData.val() == 'Sad' || newData.val() == 'Excited' || newData.val() == 'Neutral' || newData.val() == 'Uncertain')"
+          },
+          "timestamp": {
+            ".validate": "newData.isNumber() && newData.val() > 0 && newData.val() <= now"
+          },
+          "$other": {
+            ".validate": false
+          }
+        }
+      }
+    },
+    "diary": {
+      "$uid": {
+        ".read": "auth != null && auth.uid == $uid",
+        ".indexOn": [
+          "timestamp"
+        ],
+        "$id": {
+          ".write": "auth != null && auth.uid == $uid",
+          ".validate": "newData.hasChildren(['entry', 'timestamp'])",
+          "entry": {
+            ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 4000"
+          },
+          "timestamp": {
+            ".validate": "newData.isNumber() && newData.val() > 0 && newData.val() <= now"
+          },
+          "$other": {
+            ".validate": false
+          }
+        }
+      }
+    }
+  }
+}
